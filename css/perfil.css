@@ -1,0 +1,405 @@
+
+/* =========================================
+   PERFIL PERSONAL - NEXO
+========================================= */
+
+.pagina-perfil {
+    background: #050907;
+    color: #dce7de;
+    overflow-x: hidden;
+}
+
+.perfil-contenedor {
+    padding: 135px 8% 100px;
+}
+
+
+/* CABECERA DEL PERFIL */
+
+.perfil-cabecera-pagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(183, 255, 223, 0.15);
+}
+
+.perfil-cabecera-pagina .seccion-numero {
+    color: #b7ffdf;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.boton-cerrar-sesion {
+    padding: 12px 16px;
+    border: 1px solid rgba(183, 255, 223, 0.35);
+    background: transparent;
+    color: #b7ffdf;
+    font-family: inherit;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.boton-cerrar-sesion:hover {
+    background: #b7ffdf;
+    color: #07100b;
+}
+
+
+/* IDENTIDAD */
+
+.perfil-principal {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 65px 0;
+}
+
+.perfil-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 125px;
+    height: 125px;
+    flex-shrink: 0;
+    border: 1px solid rgba(183, 255, 223, 0.5);
+    border-radius: 50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(183, 255, 223, 0.17),
+            rgba(183, 255, 223, 0.025)
+        );
+    color: #b7ffdf;
+    font-size: 42px;
+    font-weight: 300;
+}
+
+.perfil-identidad h1 {
+    margin: 14px 0 8px;
+    color: #dce7de;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 300;
+    letter-spacing: -3px;
+}
+
+.perfil-email {
+    margin: 0;
+    color: #b7ffdf;
+    font-size: 11px;
+}
+
+.perfil-biografia {
+    max-width: 650px;
+    margin: 18px 0;
+    color: #929f96;
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+.perfil-fecha {
+    color: #758279;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* DATOS */
+
+.perfil-datos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid rgba(183, 255, 223, 0.16);
+    border-bottom: 1px solid rgba(183, 255, 223, 0.16);
+}
+
+.perfil-dato {
+    padding: 25px;
+    border-right: 1px solid rgba(183, 255, 223, 0.16);
+}
+
+.perfil-dato:last-child {
+    border-right: none;
+}
+
+.perfil-dato span {
+    display: block;
+    margin-bottom: 12px;
+    color: #829187;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.perfil-dato strong {
+    color: #b7ffdf;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+
+/* SECCIONES */
+
+.perfil-edicion,
+.perfil-etiquetas,
+.perfil-publicaciones {
+    padding-top: 90px;
+}
+
+.perfil-titulo-seccion {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.perfil-titulo-seccion h2,
+.perfil-etiquetas h2 {
+    margin: 15px 0 0;
+    color: #dce7de;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 300;
+    letter-spacing: -1.5px;
+}
+
+.perfil-indicador {
+    color: #829187;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* FORMULARIO */
+
+#formPerfil {
+    max-width: 750px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.campo-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campo-perfil label {
+    color: #a9b8ad;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.campo-perfil input,
+.campo-perfil textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgba(183, 255, 223, 0.17);
+    border-radius: 0;
+    outline: none;
+    background: #080e0a;
+    color: #dce7de;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.campo-perfil input:focus,
+.campo-perfil textarea:focus {
+    border-color: #b7ffdf;
+}
+
+.campo-perfil textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.8;
+}
+
+.campo-perfil input::placeholder,
+.campo-perfil textarea::placeholder {
+    color: #657269;
+}
+
+.campo-perfil small {
+    color: #758279;
+    font-size: 10px;
+}
+
+.boton-guardar-perfil {
+    align-self: flex-start;
+    padding: 15px 22px;
+    border: 1px solid #b7ffdf;
+    background: #b7ffdf;
+    color: #07100b;
+    font-family: inherit;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.boton-guardar-perfil:hover {
+    background: transparent;
+    color: #b7ffdf;
+}
+
+.mensaje-perfil {
+    min-height: 15px;
+    color: #b7ffdf;
+    font-size: 11px;
+}
+
+
+/* DISCIPLINAS E INTERESES */
+
+.perfil-etiquetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    border-top: 1px solid rgba(183, 255, 223, 0.15);
+}
+
+.lista-etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 40px;
+    margin-top: 25px;
+}
+
+.etiqueta-perfil {
+    padding: 10px 14px;
+    border: 1px solid rgba(183, 255, 223, 0.25);
+    color: #b7ffdf;
+    font-size: 10px;
+}
+
+
+/* PUBLICACIONES */
+
+.perfil-publicaciones {
+    border-top: 1px solid rgba(183, 255, 223, 0.15);
+}
+
+.perfil-titulo-seccion > a {
+    color: #b7ffdf;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.perfil-titulo-seccion > a:hover {
+    text-decoration: underline;
+}
+
+.mis-publicaciones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.tarjeta-perfil-publicacion {
+    padding: 25px;
+    border: 1px solid rgba(183, 255, 223, 0.16);
+    background: rgba(183, 255, 223, 0.025);
+}
+
+.tarjeta-perfil-publicacion span {
+    color: #b7ffdf;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.tarjeta-perfil-publicacion h3 {
+    margin: 17px 0 12px;
+    color: #dce7de;
+    font-size: 19px;
+    font-weight: 300;
+}
+
+.tarjeta-perfil-publicacion p {
+    color: #929f96;
+    font-size: 11px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.tarjeta-perfil-publicacion small {
+    color: #758279;
+    font-size: 9px;
+}
+
+.sin-publicaciones-perfil {
+    padding: 30px;
+    border: 1px solid rgba(183, 255, 223, 0.15);
+    color: #929f96;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .perfil-contenedor {
+        padding: 120px 6% 75px;
+    }
+
+    .perfil-etiquetas {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .mis-publicaciones {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .perfil-cabecera-pagina {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .perfil-principal {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 25px;
+        padding: 45px 0;
+    }
+
+    .perfil-avatar {
+        width: 95px;
+        height: 95px;
+        font-size: 32px;
+    }
+
+    .perfil-dato {
+        padding: 17px 10px;
+    }
+
+    .perfil-dato span {
+        font-size: 8px;
+    }
+
+    .perfil-dato strong {
+        font-size: 23px;
+    }
+
+    .perfil-titulo-seccion {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .perfil-edicion,
+    .perfil-etiquetas,
+    .perfil-publicaciones {
+        padding-top: 65px;
+    }
+
+}

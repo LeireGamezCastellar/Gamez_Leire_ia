@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Descubrir | NEXO</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/archivo.css">
+    <link rel="stylesheet" href="css/descubrir.css">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html" class="activo">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="cuenta.html" class="crear-cuenta" id="enlaceCuenta">
+            CREAR CUENTA
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="descubrir-hero">
+
+            <p class="descubrir-etiqueta">
+                EXPLORA · INVESTIGA · CONECTA
+            </p>
+
+            <h1>Descubrir<span>.</span></h1>
+
+            <p class="descubrir-descripcion">
+                Un espacio para explorar ideas, disciplinas y conexiones
+                que abren nuevas formas de entender el mundo.
+            </p>
+
+            <a href="#archivo" class="descubrir-scroll">
+                EXPLORAR ARCHIVO ↓
+            </a>
+
+        </section>
+
+        <!-- ARCHIVO -->
+        <section id="archivo">
+
+            <div class="archivo-intro">
+
+                <p class="seccion-etiqueta">
+                    01 — ARCHIVO DE EXPLORACIÓN
+                </p>
+
+                <h2>Universos por descubrir.</h2>
+
+                <p>
+                    Explora diferentes territorios creativos y encuentra
+                    conexiones inesperadas entre disciplinas.
+                </p>
+
+            </div>
+
+            <!-- BUSCADOR Y FILTROS -->
+            <div class="descubrir-controles">
+
+                <div class="descubrir-filtros">
+
+                    <button class="filtro-descubrir activo" data-filtro="todos">
+                        TODOS
+                    </button>
+
+                    <button class="filtro-descubrir" data-filtro="ciencia">
+                        CIENCIA
+                    </button>
+
+                    <button class="filtro-descubrir" data-filtro="diseno">
+                        DISEÑO
+                    </button>
+
+                    <button class="filtro-descubrir" data-filtro="tecnologia">
+                        TECNOLOGÍA
+                    </button>
+
+                    <button class="filtro-descubrir" data-filtro="arte">
+                        ARTE
+                    </button>
+
+                    <button class="filtro-descubrir" data-filtro="naturaleza">
+                        NATURALEZA
+                    </button>
+
+                </div>
+
+                <div class="descubrir-buscador">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="buscador-proyectos"
+                        placeholder="Buscar en el archivo..."
+                        aria-label="Buscar proyectos de Descubrir"
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- TARJETAS -->
+            <div class="archivo-grid" id="lista-descubrir">
+
+                <!-- PROYECTO 01 -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="ciencia"
+                >
+
+                    <a href="proyecto-01.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo universos"></div>
+
+                        <span class="archivo-numero">01</span>
+                        <span class="archivo-etiqueta">EXPLORACIÓN</span>
+
+                        <h3 class="archivo-titulo">
+                            Universos posibles
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            CIENCIA · ESPACIO
+                        </span>
+
+                        <h3>Más allá de lo conocido</h3>
+
+                        <p>
+                            Ideas y preguntas sobre el universo, sus
+                            posibilidades y los límites de nuestra imaginación.
+                        </p>
+
+                        <a href="proyecto-01.html" class="archivo-enlace">
+                            EXPLORAR CONTENIDO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 02 -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="diseno"
+                >
+
+                    <a href="proyecto-02.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo espacios"></div>
+
+                        <span class="archivo-numero">02</span>
+                        <span class="archivo-etiqueta">EXPLORACIÓN</span>
+
+                        <h3 class="archivo-titulo">
+                            Espacios futuros
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            DISEÑO · ARQUITECTURA
+                        </span>
+
+                        <h3>Imaginar nuevos lugares</h3>
+
+                        <p>
+                            Nuevas formas de habitar, construir y relacionarnos
+                            con los espacios que nos rodean.
+                        </p>
+
+                        <a href="proyecto-02.html" class="archivo-enlace">
+                            EXPLORAR CONTENIDO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 03 -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="tecnologia"
+                >
+
+                    <a href="proyecto-03.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo inteligencias"></div>
+
+                        <span class="archivo-numero">03</span>
+                        <span class="archivo-etiqueta">EXPLORACIÓN</span>
+
+                        <h3 class="archivo-titulo">
+                            Otras inteligencias
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            TECNOLOGÍA · CULTURA
+                        </span>
+
+                        <h3>Nuevas formas de pensar</h3>
+
+                        <p>
+                            Una mirada a la inteligencia artificial y a las
+                            relaciones entre personas y tecnología.
+                        </p>
+
+                        <a href="proyecto-03.html" class="archivo-enlace">
+                            EXPLORAR CONTENIDO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 04 -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="arte naturaleza"
+                >
+
+                    <a href="proyecto-04.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo materia"></div>
+
+                        <span class="archivo-numero">04</span>
+                        <span class="archivo-etiqueta">EXPLORACIÓN</span>
+
+                        <h3 class="archivo-titulo">
+                            Materia viva
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            ARTE · NATURALEZA
+                        </span>
+
+                        <h3>La creatividad de lo natural</h3>
+
+                        <p>
+                            Materiales, formas y procesos naturales como
+                            punto de partida para nuevas ideas.
+                        </p>
+
+                        <a href="proyecto-04.html" class="archivo-enlace">
+                            EXPLORAR CONTENIDO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- MENSAJE SI NO HAY RESULTADOS -->
+            <p id="sin-resultados" class="descubrir-sin-resultados">
+                No se han encontrado resultados. Prueba con otra búsqueda
+                o selecciona otra categoría.
+            </p>
+
+        </section>
+
+        <!-- ACCESOS A OTRAS SECCIONES -->
+        <section class="accesos-nexo">
+
+            <a href="index.html">INICIO ↗</a>
+            <a href="proyectos.html">PROYECTOS ↗</a>
+            <a href="comunidad.html">COMUNIDAD ↗</a>
+            <a href="museo.html">MUSEO DIGITAL ↗</a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>
+                Una plataforma para investigar, crear y compartir entre disciplinas.
+            </p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="index.html">INICIO</a>
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+            <a href="cuenta.html">CUENTA</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+    <!-- BUSCADOR Y FILTROS -->
+    <script>
+
+        const buscador = document.getElementById("buscador-proyectos");
+
+        const tarjetas = document.querySelectorAll(".proyecto-card");
+
+        const botonesFiltro = document.querySelectorAll(".filtro-descubrir");
+
+        const mensajeVacio = document.getElementById("sin-resultados");
+
+        let filtroActual = "todos";
+
+
+        function filtrarContenido() {
+
+            const busqueda = buscador.value.toLowerCase().trim();
+
+            let resultados = 0;
+
+            tarjetas.forEach(tarjeta => {
+
+                const texto = tarjeta.textContent.toLowerCase();
+
+                const categorias = tarjeta.dataset.categorias;
+
+                const coincideBusqueda = texto.includes(busqueda);
+
+                const coincideFiltro =
+                    filtroActual === "todos" ||
+                    categorias.split(" ").includes(filtroActual);
+
+                const mostrar = coincideBusqueda && coincideFiltro;
+
+                tarjeta.classList.toggle("oculto", !mostrar);
+
+                if (mostrar) {
+                    resultados++;
+                }
+
+            });
+
+            mensajeVacio.style.display =
+                resultados === 0 ? "block" : "none";
+
+        }
+
+
+        botonesFiltro.forEach(boton => {
+
+            boton.addEventListener("click", function () {
+
+                botonesFiltro.forEach(elemento => {
+                    elemento.classList.remove("activo");
+                });
+
+                this.classList.add("activo");
+
+                filtroActual = this.dataset.filtro;
+
+                filtrarContenido();
+
+            });
+
+        });
+
+
+        buscador.addEventListener("input", filtrarContenido);
+
+
+        // ACTUALIZAR ENLACE DE CUENTA
+
+        const enlaceCuenta = document.getElementById("enlaceCuenta");
+
+        const sesion = localStorage.getItem("nexo_sesion");
+
+        if (sesion) {
+
+            enlaceCuenta.href = "perfil.html";
+
+            enlaceCuenta.textContent = "MI PERFIL";
+
+        }
+
+    </script>
+
+</body>
+</html>

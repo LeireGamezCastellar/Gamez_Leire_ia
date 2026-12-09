@@ -1,0 +1,218 @@
+
+/* =====================================
+   NEXO - PÁGINA DESCUBRIR
+===================================== */
+
+
+/* PORTADA */
+
+.descubrir-hero {
+    min-height: 650px;
+    padding: 190px 8% 100px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    border-bottom: 1px solid var(--linea);
+}
+
+.descubrir-coordenada {
+    position: absolute;
+    top: 125px;
+    right: 8%;
+    color: var(--texto-secundario);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.descubrir-etiqueta,
+.seccion-etiqueta {
+    color: var(--verde-suave);
+    font-size: 10px;
+    letter-spacing: 2.5px;
+}
+
+.descubrir-hero h1 {
+    margin-top: 25px;
+    font-size: clamp(75px, 12vw, 140px);
+    font-weight: 300;
+    letter-spacing: -7px;
+    line-height: 0.95;
+}
+
+.descubrir-hero h1 span {
+    color: var(--verde);
+}
+
+.descubrir-descripcion {
+    max-width: 450px;
+    margin-top: 35px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.descubrir-scroll {
+    margin-top: 55px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--linea);
+    color: var(--verde);
+    font-size: 9px;
+    letter-spacing: 2px;
+    transition: border-color 0.3s;
+}
+
+.descubrir-scroll:hover {
+    border-color: var(--verde);
+}
+
+
+/* =====================================
+   BUSCADOR Y FILTROS
+===================================== */
+
+.descubrir-controles {
+    margin: 35px 8% 10px;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    border-top: 1px solid var(--linea);
+    border-bottom: 1px solid var(--linea);
+}
+
+.descubrir-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+}
+
+.filtro-descubrir {
+    padding: 10px 14px;
+    border: 1px solid var(--linea);
+    background: transparent;
+    color: var(--texto-secundario);
+    font-family: inherit;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filtro-descubrir:hover,
+.filtro-descubrir.activo {
+    color: #07100b;
+    background: var(--verde);
+    border-color: var(--verde);
+}
+
+
+/* BUSCADOR */
+
+.descubrir-buscador {
+    min-width: 220px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--linea);
+}
+
+.descubrir-buscador span {
+    color: var(--verde);
+    font-size: 22px;
+}
+
+#buscador-proyectos {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--texto);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+#buscador-proyectos::placeholder {
+    color: var(--texto-secundario);
+}
+
+
+/* TARJETAS OCULTAS AL FILTRAR */
+
+.proyecto-card.oculto {
+    display: none;
+}
+
+
+/* MENSAJE SIN RESULTADOS */
+
+.descubrir-sin-resultados {
+    display: none;
+    margin: 20px 8% 80px;
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .descubrir-controles {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .descubrir-buscador {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .descubrir-hero {
+        min-height: 570px;
+        padding: 100px 6% 70px;
+    }
+
+    .descubrir-coordenada {
+        top: 35px;
+        right: 6%;
+    }
+
+    .descubrir-hero h1 {
+        letter-spacing: -4px;
+    }
+
+    .descubrir-descripcion {
+        font-size: 13px;
+    }
+
+    .descubrir-controles {
+        margin: 25px 6% 10px;
+        gap: 20px;
+    }
+
+    .descubrir-filtros {
+        gap: 7px;
+    }
+
+    .filtro-descubrir {
+        padding: 9px 10px;
+        font-size: 8px;
+    }
+
+    .descubrir-sin-resultados {
+        margin: 20px 6% 60px;
+    }
+
+}

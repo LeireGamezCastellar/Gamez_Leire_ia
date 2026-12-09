@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi perfil | NEXO</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+
+<body class="pagina-perfil">
+
+    <header class="cabecera">
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="perfil.html" class="crear-cuenta">MI PERFIL</a>
+    </header>
+
+
+    <main class="perfil-contenedor">
+
+        <div class="perfil-cabecera-pagina">
+            <span class="seccion-numero">NEXO COMMUNITY / PERFIL PERSONAL</span>
+
+            <button type="button" id="cerrarSesion" class="boton-cerrar-sesion">
+                CERRAR SESIÓN ↗
+            </button>
+        </div>
+
+
+        <!-- INFORMACIÓN DEL PERFIL -->
+
+        <section class="perfil-principal">
+
+            <div class="perfil-avatar" id="perfilAvatar">
+                N
+            </div>
+
+            <div class="perfil-identidad">
+
+                <span class="seccion-numero">MI ESPACIO PERSONAL</span>
+
+                <h1 id="perfilNombre">Usuario NEXO</h1>
+
+                <p id="perfilEmail" class="perfil-email"></p>
+
+                <p id="perfilBiografia" class="perfil-biografia">
+                    Todavía no has añadido una biografía.
+                </p>
+
+                <span id="perfilFecha" class="perfil-fecha"></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- DATOS DEL PERFIL -->
+
+        <section class="perfil-datos">
+
+            <div class="perfil-dato">
+                <span>PUBLICACIONES</span>
+                <strong id="totalPublicaciones">0</strong>
+            </div>
+
+            <div class="perfil-dato">
+                <span>DISCIPLINAS</span>
+                <strong id="totalDisciplinas">0</strong>
+            </div>
+
+            <div class="perfil-dato">
+                <span>INTERESES</span>
+                <strong id="totalIntereses">0</strong>
+            </div>
+
+        </section>
+
+
+        <!-- EDITAR PERFIL -->
+
+        <section class="perfil-edicion">
+
+            <div class="perfil-titulo-seccion">
+                <div>
+                    <span class="seccion-numero">01 — PERSONALIZACIÓN</span>
+                    <h2>Edita tu perfil.</h2>
+                </div>
+
+                <span class="perfil-indicador">TU ESPACIO</span>
+            </div>
+
+
+            <form id="formPerfil">
+
+                <div class="campo-perfil">
+                    <label for="editarNombre">Nombre de usuario</label>
+
+                    <input
+                        type="text"
+                        id="editarNombre"
+                        maxlength="35"
+                        required
+                    >
+                </div>
+
+                <div class="campo-perfil">
+                    <label for="editarBiografia">Sobre mí</label>
+
+                    <textarea
+                        id="editarBiografia"
+                        rows="5"
+                        maxlength="500"
+                        placeholder="Cuéntanos quién eres y qué te interesa..."
+                    ></textarea>
+                </div>
+
+                <div class="campo-perfil">
+                    <label for="editarDisciplinas">
+                        Mis disciplinas
+                    </label>
+
+                    <input
+                        type="text"
+                        id="editarDisciplinas"
+                        placeholder="Ejemplo: Diseño, fotografía, arte..."
+                    >
+
+                    <small>Separa las disciplinas con comas.</small>
+                </div>
+
+                <div class="campo-perfil">
+                    <label for="editarIntereses">
+                        Mis intereses
+                    </label>
+
+                    <input
+                        type="text"
+                        id="editarIntereses"
+                        placeholder="Ejemplo: Naturaleza, tecnología, música..."
+                    >
+
+                    <small>Separa los intereses con comas.</small>
+                </div>
+
+                <button type="submit" class="boton-guardar-perfil">
+                    GUARDAR CAMBIOS ↗
+                </button>
+
+                <p id="mensajePerfil" class="mensaje-perfil" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- DISCIPLINAS E INTERESES VISIBLES -->
+
+        <section class="perfil-etiquetas">
+
+            <div>
+                <span class="seccion-numero">02 — DISCIPLINAS</span>
+                <h2>Lo que hago.</h2>
+                <div id="listaDisciplinas" class="lista-etiquetas"></div>
+            </div>
+
+            <div>
+                <span class="seccion-numero">03 — INTERESES</span>
+                <h2>Lo que me mueve.</h2>
+                <div id="listaIntereses" class="lista-etiquetas"></div>
+            </div>
+
+        </section>
+
+
+        <!-- PUBLICACIONES DEL USUARIO -->
+
+        <section class="perfil-publicaciones">
+
+            <div class="perfil-titulo-seccion">
+                <div>
+                    <span class="seccion-numero">04 — ACTIVIDAD</span>
+                    <h2>Mis publicaciones.</h2>
+                </div>
+
+                <a href="comunidad.html">IR A COMUNIDAD ↗</a>
+            </div>
+
+            <div id="misPublicaciones" class="mis-publicaciones"></div>
+
+            <p id="sinPublicacionesPerfil" class="sin-publicaciones-perfil">
+                Todavía no has publicado nada en la comunidad.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>Una plataforma para investigar, crear y compartir entre disciplinas.</p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="descubrir.html">ARCHIVO</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+    <script src="js/perfil.js"></script>
+
+</body>
+</html>

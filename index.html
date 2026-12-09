@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXO — Conectar lo posible</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <header class="cabecera">
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="cuenta.html" class="crear-cuenta" id="enlaceCuenta">
+            CREAR CUENTA
+        </a>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero">
+
+            <div class="hero-texto">
+
+                <p class="etiqueta">
+                    <span></span>
+                    PLATAFORMA TRANSDISCIPLINAR / 2025
+                </p>
+
+                <h1>
+                    Conectar<br>
+                    lo <span>posible.</span>
+                </h1>
+
+                <p class="descripcion">
+                    Arte, ciencia y tecnología orbitan un mismo espacio.
+                </p>
+
+                <p class="instruccion">
+                    Explora el sistema. Selecciona un planeta para entrar.
+                </p>
+
+                <div class="hero-coordenadas">
+                    <span>NEXO / 001</span>
+                    <span>—</span>
+                    <span>UN UNIVERSO DE IDEAS</span>
+                </div>
+
+            </div>
+
+            <!-- SISTEMA SOLAR INTERACTIVO -->
+            <div class="escena-contenedor">
+
+                <canvas
+                    id="sistemaSolar"
+                    aria-label="Sistema solar interactivo de NEXO">
+                </canvas>
+
+                <div class="instrucciones">
+                    <span class="instrucciones-titulo">CÓMO EXPLORAR</span>
+                    <p>Arrastra para girar</p>
+                    <p>Haz clic en un planeta para entrar</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MANIFIESTO -->
+        <section class="manifiesto" id="manifiesto">
+
+            <div class="manifiesto-etiqueta">
+                01 / MANIFIESTO
+            </div>
+
+            <div class="manifiesto-contenido">
+
+                <p class="manifiesto-intro">
+                    UN PUNTO DE ENCUENTRO ENTRE DISCIPLINAS
+                </p>
+
+                <h2>
+                    Las ideas no tienen<br>
+                    límites. <span>Las conexiones tampoco.</span>
+                </h2>
+
+                <p class="manifiesto-descripcion">
+                    NEXO es un espacio de encuentro entre arte,
+                    ciencia y tecnología. Un lugar donde diferentes
+                    disciplinas se relacionan para explorar nuevas
+                    posibilidades, compartir conocimientos y crear
+                    conexiones.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ACCESOS A LAS SECCIONES -->
+        <section class="accesos-nexo" aria-label="Explorar NEXO">
+
+            <a href="descubrir.html">DESCUBRIR ↗</a>
+            <a href="proyectos.html">PROYECTOS ↗</a>
+            <a href="comunidad.html">COMUNIDAD ↗</a>
+            <a href="museo.html">MUSEO DIGITAL ↗</a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>Una plataforma para investigar, crear y compartir entre disciplinas.</p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="index.html">INICIO</a>
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+            <a href="cuenta.html">CUENTA</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+    <script src="js/sistema.js"></script>
+
+    <script>
+        const enlaceCuenta = document.getElementById("enlaceCuenta");
+        const sesion = localStorage.getItem("nexo_sesion");
+
+        if (sesion) {
+            enlaceCuenta.href = "perfil.html";
+            enlaceCuenta.textContent = "MI PERFIL";
+        }
+    </script>
+
+</body>
+</html>

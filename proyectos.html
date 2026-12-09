@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Proyectos | NEXO</title>
+
+    <!-- ESTILOS GENERALES -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- ESTILOS COMPARTIDOS DE LAS TARJETAS -->
+    <link rel="stylesheet" href="css/archivo.css">
+
+    <!-- ESTILO DE LA PORTADA DE DESCUBRIR -->
+    <link rel="stylesheet" href="css/descubrir.css">
+
+    <!-- ESTILOS PROPIOS DE PROYECTOS -->
+    <link rel="stylesheet" href="css/proyectos.css">
+</head>
+
+
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html" class="activo">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="cuenta.html" class="crear-cuenta" id="enlaceCuenta">
+            CREAR CUENTA
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- PORTADA: MISMA ESTRUCTURA QUE DESCUBRIR -->
+        <section class="descubrir-hero proyectos-hero">
+
+
+            <p class="descubrir-etiqueta">
+                INVESTIGA · COLABORA · CREA
+            </p>
+
+            <h1>Proyectos<span>.</span></h1>
+
+            <p class="descubrir-descripcion">
+                Espacios de encuentro donde distintas disciplinas se conectan
+                para investigar, experimentar y crear nuevas posibilidades.
+            </p>
+
+            <a href="#archivo" class="descubrir-scroll">
+                EXPLORAR PROYECTOS ↓
+            </a>
+
+        </section>
+
+        <!-- ARCHIVO DE PROYECTOS -->
+        <section id="archivo">
+
+            <div class="archivo-intro">
+
+                <p class="seccion-etiqueta">
+                    01 — ARCHIVO COLABORATIVO
+                </p>
+
+                <h2>Ideas en movimiento.</h2>
+
+                <p>
+                    Cada proyecto nace de una pregunta y crece gracias al
+                    intercambio de conocimientos. Descubre cómo disciplinas
+                    diferentes pueden trabajar juntas.
+                </p>
+
+            </div>
+
+            <!-- BUSCADOR Y FILTROS -->
+            <div class="proyectos-controles">
+
+                <div class="proyectos-filtros">
+
+                    <button class="filtro activo" data-filtro="todos">
+                        TODOS
+                    </button>
+
+                    <button class="filtro" data-filtro="arte">
+                        ARTE
+                    </button>
+
+                    <button class="filtro" data-filtro="ciencia">
+                        CIENCIA
+                    </button>
+
+                    <button class="filtro" data-filtro="tecnologia">
+                        TECNOLOGÍA
+                    </button>
+
+                    <button class="filtro" data-filtro="diseno">
+                        DISEÑO
+                    </button>
+
+                </div>
+
+                <div class="proyectos-buscador">
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="buscador-proyectos"
+                        placeholder="Buscar proyecto..."
+                        aria-label="Buscar proyectos"
+                    >
+                </div>
+
+            </div>
+
+            <!-- TARJETAS: MISMA ESTRUCTURA QUE DESCUBRIR -->
+            <div class="archivo-grid" id="lista-proyectos">
+
+                <!-- BIOSFERA -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="arte ciencia"
+                >
+
+                    <a href="proyecto-colaborativo-01.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo biosfera"></div>
+
+                        <span class="archivo-numero">01</span>
+
+                        <span class="archivo-etiqueta">
+                            ARTE · BIOLOGÍA
+                        </span>
+
+                        <h3 class="archivo-titulo">
+                            BIOSFERA
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            PROYECTO COLABORATIVO
+                        </span>
+
+                        <h3>La conexión entre arte y naturaleza</h3>
+
+                        <p>
+                            Una exploración de los procesos naturales y su
+                            relación con la creatividad artística.
+                        </p>
+
+                        <a href="proyecto-colaborativo-01.html" class="archivo-enlace">
+                            EXPLORAR PROYECTO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- FRECUENCIAS -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="arte tecnologia"
+                >
+
+                    <a href="proyecto-colaborativo-02.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo frecuencias"></div>
+
+                        <span class="archivo-numero">02</span>
+
+                        <span class="archivo-etiqueta">
+                            MÚSICA · TECNOLOGÍA
+                        </span>
+
+                        <h3 class="archivo-titulo">
+                            FRECUENCIAS
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            PROYECTO COLABORATIVO
+                        </span>
+
+                        <h3>El sonido como experiencia</h3>
+
+                        <p>
+                            Un encuentro entre música y tecnología para
+                            experimentar con nuevas formas de expresión sonora.
+                        </p>
+
+                        <a href="proyecto-colaborativo-02.html" class="archivo-enlace">
+                            EXPLORAR PROYECTO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- NUEVOS HORIZONTES -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="diseno ciencia"
+                >
+
+                    <a href="proyecto-colaborativo-03.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo horizontes"></div>
+
+                        <span class="archivo-numero">03</span>
+
+                        <span class="archivo-etiqueta">
+                            DISEÑO · CIENCIA
+                        </span>
+
+                        <h3 class="archivo-titulo">
+                            NUEVOS HORIZONTES
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            PROYECTO COLABORATIVO
+                        </span>
+
+                        <h3>Imaginar lo que todavía no existe</h3>
+
+                        <p>
+                            Diseño y ciencia se unen para investigar
+                            posibilidades y futuros alternativos.
+                        </p>
+
+                        <a href="proyecto-colaborativo-03.html" class="archivo-enlace">
+                            EXPLORAR PROYECTO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- OTRAS REALIDADES -->
+                <article
+                    class="archivo-card proyecto-card"
+                    data-categorias="arte tecnologia"
+                >
+
+                    <a href="proyecto-colaborativo-04.html" class="archivo-imagen">
+
+                        <div class="archivo-imagen-fondo realidades"></div>
+
+                        <span class="archivo-numero">04</span>
+
+                        <span class="archivo-etiqueta">
+                            ARTE · CULTURA DIGITAL
+                        </span>
+
+                        <h3 class="archivo-titulo">
+                            OTRAS REALIDADES
+                        </h3>
+
+                        <span class="archivo-flecha">↗</span>
+
+                    </a>
+
+                    <div class="archivo-info">
+
+                        <span class="archivo-categoria">
+                            PROYECTO COLABORATIVO
+                        </span>
+
+                        <h3>Explorar nuevos mundos digitales</h3>
+
+                        <p>
+                            Una investigación sobre las posibilidades
+                            creativas de los entornos y lenguajes digitales.
+                        </p>
+
+                        <a href="proyecto-colaborativo-04.html" class="archivo-enlace">
+                            EXPLORAR PROYECTO ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="sin-resultados" class="proyectos-sin-resultados">
+                No se han encontrado proyectos. Prueba con otra búsqueda
+                o selecciona otra categoría.
+            </p>
+
+        </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>
+                Una plataforma para investigar, crear y compartir entre disciplinas.
+            </p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="index.html">INICIO</a>
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+            <a href="cuenta.html">CUENTA</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+    <!-- FILTROS Y BUSCADOR -->
+    <script>
+
+        const filtros = document.querySelectorAll(".filtro");
+        const tarjetas = document.querySelectorAll(".proyecto-card");
+        const buscador = document.getElementById("buscador-proyectos");
+        const mensajeVacio = document.getElementById("sin-resultados");
+
+        let filtroActual = "todos";
+
+        function filtrarProyectos() {
+
+            const busqueda = buscador.value.toLowerCase().trim();
+
+            let visibles = 0;
+
+            tarjetas.forEach(tarjeta => {
+
+                const categorias = tarjeta.dataset.categorias.split(" ");
+                const texto = tarjeta.textContent.toLowerCase();
+
+                const coincideFiltro =
+                    filtroActual === "todos" ||
+                    categorias.includes(filtroActual);
+
+                const coincideBusqueda = texto.includes(busqueda);
+
+                const mostrar = coincideFiltro && coincideBusqueda;
+
+                tarjeta.classList.toggle("oculto", !mostrar);
+
+                if (mostrar) {
+                    visibles++;
+                }
+
+            });
+
+            mensajeVacio.style.display =
+                visibles === 0 ? "block" : "none";
+
+        }
+
+        filtros.forEach(boton => {
+
+            boton.addEventListener("click", () => {
+
+                filtros.forEach(filtro => {
+                    filtro.classList.remove("activo");
+                });
+
+                boton.classList.add("activo");
+
+                filtroActual = boton.dataset.filtro;
+
+                filtrarProyectos();
+
+            });
+
+        });
+
+        buscador.addEventListener("input", filtrarProyectos);
+
+
+        // ACTUALIZAR ENLACE DE CUENTA
+
+        const enlaceCuenta = document.getElementById("enlaceCuenta");
+        const sesion = localStorage.getItem("nexo_sesion");
+
+        if (sesion) {
+            enlaceCuenta.href = "perfil.html";
+            enlaceCuenta.textContent = "MI PERFIL";
+        }
+
+    </script>
+
+</body>
+</html>

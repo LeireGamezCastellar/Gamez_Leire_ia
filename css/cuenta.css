@@ -1,0 +1,289 @@
+
+/* =========================================
+   CUENTA - NEXO
+========================================= */
+
+.pagina-cuenta {
+    background: #050907;
+    color: #dce7de;
+    overflow-x: hidden;
+}
+
+.cuenta-contenedor {
+    min-height: 850px;
+    padding: 150px 9% 100px;
+    display: grid;
+    grid-template-columns: 1fr 470px;
+    align-items: center;
+    gap: 100px;
+    background:
+        radial-gradient(
+            ellipse at 20% 50%,
+            rgba(90, 139, 111, 0.12),
+            transparent 45%
+        ),
+        #050907;
+}
+
+/* PRESENTACIÓN */
+
+.cuenta-presentacion {
+    max-width: 600px;
+}
+
+.cuenta-presentacion .seccion-numero {
+    color: #b7ffdf;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.cuenta-presentacion h1 {
+    margin: 35px 0;
+    color: #dce7de;
+    font-size: clamp(65px, 8vw, 105px);
+    font-weight: 300;
+    line-height: 0.95;
+    letter-spacing: -6px;
+}
+
+.cuenta-presentacion h1 span {
+    color: #b7ffdf;
+}
+
+.cuenta-presentacion > p {
+    max-width: 440px;
+    color: #929f96;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.cuenta-frase {
+    margin-top: 65px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(183, 255, 223, 0.2);
+    color: #829187;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+
+/* PANEL */
+
+.cuenta-panel {
+    width: 100%;
+    padding: 35px;
+    border: 1px solid rgba(183, 255, 223, 0.17);
+    background: rgba(183, 255, 223, 0.025);
+}
+
+
+/* PESTAÑAS */
+
+.cuenta-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 45px;
+    border-bottom: 1px solid rgba(183, 255, 223, 0.15);
+}
+
+.cuenta-tab {
+    padding: 14px 5px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: #87958b;
+    font-family: inherit;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.cuenta-tab.activa {
+    border-bottom-color: #b7ffdf;
+    color: #b7ffdf;
+}
+
+
+/* FORMULARIOS */
+
+.form-cuenta {
+    display: none;
+}
+
+.form-cuenta.activo {
+    display: block;
+}
+
+.form-cuenta > .seccion-numero {
+    color: #b7ffdf;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.form-cuenta h2 {
+    margin: 17px 0 8px;
+    color: #dce7de;
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: -1.5px;
+}
+
+.cuenta-descripcion {
+    margin: 0 0 30px;
+    color: #929f96;
+    font-size: 12px;
+}
+
+
+/* CAMPOS */
+
+.campo-cuenta {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.campo-cuenta label {
+    color: #a9b8ad;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.campo-cuenta input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid rgba(183, 255, 223, 0.17);
+    border-radius: 0;
+    outline: none;
+    background: #080e0a;
+    color: #dce7de;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.campo-cuenta input:focus {
+    border-color: #b7ffdf;
+}
+
+.campo-cuenta input::placeholder {
+    color: #657269;
+}
+
+
+/* BOTÓN */
+
+.boton-cuenta {
+    width: 100%;
+    margin-top: 10px;
+    padding: 16px;
+    border: 1px solid #b7ffdf;
+    background: #b7ffdf;
+    color: #07100b;
+    font-family: inherit;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.boton-cuenta span {
+    margin-left: 12px;
+}
+
+.boton-cuenta:hover {
+    background: transparent;
+    color: #b7ffdf;
+}
+
+
+/* MENSAJES */
+
+.mensaje-cuenta {
+    min-height: 18px;
+    margin: 15px 0 0;
+    color: #b7ffdf;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.mensaje-cuenta.error {
+    color: #e6a49a;
+}
+
+
+/* CAMBIAR FORMULARIO */
+
+.cuenta-cambio {
+    margin-top: 25px;
+    color: #929f96;
+    font-size: 11px;
+    text-align: center;
+}
+
+.cuenta-cambio button {
+    border: none;
+    background: transparent;
+    color: #b7ffdf;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.cuenta-cambio button:hover {
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+
+    .cuenta-contenedor {
+        grid-template-columns: 1fr 420px;
+        gap: 45px;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .cuenta-contenedor {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding-top: 130px;
+    }
+
+    .cuenta-presentacion h1 {
+        font-size: 75px;
+    }
+
+    .cuenta-panel {
+        max-width: 550px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .cuenta-contenedor {
+        padding: 120px 6% 70px;
+    }
+
+    .cuenta-presentacion h1 {
+        font-size: 60px;
+        letter-spacing: -4px;
+    }
+
+    .cuenta-panel {
+        padding: 22px;
+    }
+
+    .form-cuenta h2 {
+        font-size: 30px;
+    }
+
+}

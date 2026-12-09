@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo Digital | NEXO</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/museo.css">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html" class="activo">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="cuenta.html" class="crear-cuenta" id="enlaceCuenta">
+            CREAR CUENTA
+        </a>
+    </header>
+
+
+    <main class="pagina-museo">
+
+        <!-- PRESENTACIÓN -->
+        <section class="museo-portada">
+
+
+            <div class="portada-contenido">
+
+                <div class="portada-texto">
+                    <p class="portada-etiqueta">
+                        UNA EXPOSICIÓN EN CONSTANTE EVOLUCIÓN
+                    </p>
+
+                    <h1>
+                        Ideas que<br>
+                        dejan <span>huella.</span>
+                    </h1>
+                </div>
+
+                <div class="portada-descripcion">
+                    <span class="punto-verde"></span>
+
+                    <p>
+                        Un espacio para descubrir las obras que nacen
+                        cuando diferentes disciplinas se encuentran.
+                        Cada pieza forma parte de una creación colectiva.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPOSICIÓN -->
+        <section class="museo-exposicion">
+
+            <div class="exposicion-cabecera">
+
+                <div>
+                    <span class="museo-numero">01 / LA COLECCIÓN</span>
+                    <h2>Archivo <span>visual.</span></h2>
+                </div>
+
+                <p>
+                    Una selección de creaciones, experimentos e ideas
+                    desarrolladas dentro de los proyectos NEXO.
+                </p>
+
+            </div>
+
+
+            <!-- FILTROS -->
+            <div class="museo-filtros" id="filtrosMuseo">
+
+                <button class="filtro-museo activo" data-filtro="todos">
+                    TODO
+                </button>
+
+                <button class="filtro-museo" data-filtro="biosfera">
+                    BIOSFERA
+                </button>
+
+                <button class="filtro-museo" data-filtro="frecuencias">
+                    FRECUENCIAS
+                </button>
+
+                <button class="filtro-museo" data-filtro="horizontes">
+                    NUEVOS HORIZONTES
+                </button>
+
+                <button class="filtro-museo" data-filtro="realidades">
+                    OTRAS REALIDADES
+                </button>
+
+            </div>
+
+
+            <!-- COLLAGE -->
+            <div class="museo-collage" id="galeriaMuseo">
+
+                <!-- Las obras se generan desde museo.js -->
+
+            </div>
+
+            <p class="museo-sin-resultados" id="sinResultados" hidden>
+                Todavía no hay obras en esta sección.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>Una plataforma para investigar, crear y compartir entre disciplinas.</p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="descubrir.html">ARCHIVO</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/museo.js"></script>
+
+</body>
+</html>

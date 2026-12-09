@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceder | NEXO</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cuenta.css">
+</head>
+
+<body class="pagina-cuenta">
+
+    <header class="cabecera">
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="cuenta.html" class="crear-cuenta">CREAR CUENTA</a>
+    </header>
+
+
+    <main class="cuenta-contenedor">
+
+        <section class="cuenta-presentacion">
+
+            <span class="seccion-numero">NEXO COMMUNITY / ACCESO</span>
+
+            <h1>Las ideas<br>empiezan<br>conectando<span>.</span></h1>
+
+            <p>
+                Forma parte de una comunidad donde compartir conocimientos,
+                encontrar colaboradores y desarrollar nuevas ideas.
+            </p>
+
+            <div class="cuenta-frase">
+                UN ESPACIO PARA CONECTAR DISCIPLINAS Y PERSONAS.
+            </div>
+
+        </section>
+
+
+        <section class="cuenta-panel">
+
+            <div class="cuenta-tabs">
+                <button
+                    type="button"
+                    class="cuenta-tab activa"
+                    data-formulario="registro"
+                >
+                    CREAR CUENTA
+                </button>
+
+                <button
+                    type="button"
+                    class="cuenta-tab"
+                    data-formulario="login"
+                >
+                    INICIAR SESIÓN
+                </button>
+            </div>
+
+
+            <!-- REGISTRO -->
+
+            <form id="formRegistro" class="form-cuenta activo">
+
+                <span class="seccion-numero">01 — NUEVO USUARIO</span>
+
+                <h2>Crea tu espacio.</h2>
+
+                <p class="cuenta-descripcion">
+                    Empieza a formar parte de NEXO.
+                </p>
+
+                <div class="campo-cuenta">
+                    <label for="registroNombre">Nombre de usuario</label>
+
+                    <input
+                        type="text"
+                        id="registroNombre"
+                        placeholder="Tu nombre"
+                        maxlength="35"
+                        required
+                    >
+                </div>
+
+                <div class="campo-cuenta">
+                    <label for="registroEmail">Correo electrónico</label>
+
+                    <input
+                        type="email"
+                        id="registroEmail"
+                        placeholder="nombre@ejemplo.com"
+                        required
+                    >
+                </div>
+
+                <div class="campo-cuenta">
+                    <label for="registroPassword">Contraseña</label>
+
+                    <input
+                        type="password"
+                        id="registroPassword"
+                        placeholder="Mínimo 6 caracteres"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <div class="campo-cuenta">
+                    <label for="registroPassword2">Repetir contraseña</label>
+
+                    <input
+                        type="password"
+                        id="registroPassword2"
+                        placeholder="Repite tu contraseña"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="boton-cuenta">
+                    CREAR MI CUENTA <span>↗</span>
+                </button>
+
+                <p id="mensajeRegistro" class="mensaje-cuenta" aria-live="polite"></p>
+
+                <p class="cuenta-cambio">
+                    ¿Ya tienes una cuenta?
+                    <button type="button" data-ir-login>Inicia sesión</button>
+                </p>
+
+            </form>
+
+
+            <!-- INICIO DE SESIÓN -->
+
+            <form id="formLogin" class="form-cuenta">
+
+                <span class="seccion-numero">02 — BIENVENIDO DE NUEVO</span>
+
+                <h2>Volver a conectar.</h2>
+
+                <p class="cuenta-descripcion">
+                    Accede a tu espacio personal.
+                </p>
+
+                <div class="campo-cuenta">
+                    <label for="loginEmail">Correo electrónico</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="nombre@ejemplo.com"
+                        required
+                    >
+                </div>
+
+                <div class="campo-cuenta">
+                    <label for="loginPassword">Contraseña</label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Tu contraseña"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="boton-cuenta">
+                    INICIAR SESIÓN <span>↗</span>
+                </button>
+
+                <p id="mensajeLogin" class="mensaje-cuenta" aria-live="polite"></p>
+
+                <p class="cuenta-cambio">
+                    ¿Todavía no tienes cuenta?
+                    <button type="button" data-ir-registro>Regístrate</button>
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>Una plataforma para investigar, crear y compartir entre disciplinas.</p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="descubrir.html">ARCHIVO</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+    <script src="js/cuenta.js"></script>
+
+</body>
+</html>

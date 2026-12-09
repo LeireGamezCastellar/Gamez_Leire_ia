@@ -1,0 +1,474 @@
+/* =====================================
+   NEXO - INICIO
+===================================== */
+
+:root {
+    --fondo: #050907;
+    --verde: #a4ffd0;
+    --verde-luz: #65ffb5;
+    --texto: #edf5f0;
+    --texto-secundario: #91a69b;
+    --linea: rgba(164, 255, 208, 0.16);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            rgba(35, 91, 59, 0.20),
+            transparent 65%
+        ),
+        #050907;
+    color: var(--texto);
+    overflow-x: hidden;
+}
+
+/* Evita que aparezcan fondos decorativos duplicados */
+body::before,
+body::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* =====================================
+   PORTADA
+===================================== */
+
+.hero {
+    position: relative;
+    min-height: 950px;
+    padding: 0 3% 55px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   TEXTO PRINCIPAL
+===================================== */
+
+.hero-texto {
+    position: relative;
+    z-index: 3;
+
+    width: 40%;
+    max-width: 500px;
+    padding-left: 3%;
+
+    text-align: left;
+    transform: translateY(-35px);
+
+    pointer-events: none;
+}
+
+/* Etiqueta superior */
+
+.etiqueta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--verde);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.etiqueta span {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+    background: var(--verde-luz);
+    box-shadow: 0 0 12px rgba(101, 255, 181, 0.6);
+}
+
+/* Título principal */
+
+.hero-texto h1 {
+    margin: 25px 0;
+
+    color: var(--texto);
+    font-size: clamp(3.2rem, 5.2vw, 6rem);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+}
+
+.hero-texto h1 span {
+    color: var(--verde);
+}
+
+/* Descripción */
+
+.descripcion {
+    max-width: 420px;
+
+    color: var(--texto-secundario);
+    font-size: 1rem;
+    line-height: 1.9;
+    letter-spacing: 0.025em;
+}
+
+/* Instrucción debajo de la descripción */
+
+.hero-texto .instruccion {
+    margin-top: 25px;
+
+    color: var(--verde);
+    font-size: 0.78rem;
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+}
+
+/* Coordenadas inferiores */
+
+.hero-coordenadas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 55px;
+
+    color: var(--texto-secundario);
+    font-size: 0.58rem;
+    letter-spacing: 0.13em;
+}
+
+/* =====================================
+   SISTEMA SOLAR
+===================================== */
+
+.escena-contenedor {
+    position: absolute;
+    z-index: 1;
+
+    top: -30px;
+    left: 0;
+
+    width: 100%;
+    height: calc(100% + 30px);
+    min-height: 950px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: visible;
+
+    /* Sube el sistema solar */
+    transform: translateY(-30px);
+}
+
+#sistemaSolar {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+    aspect-ratio: auto;
+
+    overflow: visible;
+    cursor: grab;
+}
+
+#sistemaSolar:active {
+    cursor: grabbing;
+}
+
+/* Iluminación suave detrás del sistema */
+
+.escena-contenedor::before {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 85%;
+    aspect-ratio: 1;
+
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(86, 155, 108, 0.13),
+        rgba(57, 117, 77, 0.05) 45%,
+        transparent 72%
+    );
+
+    filter: blur(55px);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Oculta elementos antiguos si todavía existen */
+
+.hero-info {
+    display: none;
+}
+
+.hero::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* =====================================
+   INSTRUCCIONES DEL SISTEMA
+===================================== */
+
+.instrucciones {
+    position: absolute;
+    z-index: 4;
+
+    top: 50%;
+    right: 5%;
+
+    transform: translateY(-50%);
+
+    width: 210px;
+    box-sizing: border-box;
+
+    padding-right: 15px;
+    border-right: 1px solid var(--linea);
+
+    text-align: right;
+    pointer-events: none;
+}
+
+.instrucciones-titulo {
+    display: block;
+    margin-bottom: 20px;
+
+    color: var(--verde);
+    font-size: 0.7rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.instrucciones p {
+    margin: 10px 0;
+
+    color: var(--texto-secundario);
+    font-size: 0.72rem;
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+}
+
+/* =====================================
+   MANIFIESTO
+===================================== */
+
+.manifiesto {
+    position: relative;
+    z-index: 2;
+
+    padding: 130px 10%;
+
+    border-top: 1px solid var(--linea);
+    background: #070d0a;
+}
+
+/* Etiqueta de sección */
+
+.manifiesto-etiqueta {
+    margin-bottom: 65px;
+
+    color: var(--verde);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+}
+
+/* Contenido central */
+
+.manifiesto-contenido {
+    max-width: 950px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.manifiesto-intro {
+    margin-bottom: 30px;
+
+    color: var(--texto-secundario);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+}
+
+/* Título del manifiesto */
+
+.manifiesto h2 {
+    max-width: 850px;
+    margin: 0 auto 30px;
+
+    color: var(--verde);
+    font-size: clamp(2.2rem, 5vw, 4.5rem);
+    font-weight: 300;
+    line-height: 1.15;
+}
+
+/* Texto destacado del título */
+
+.manifiesto h2 span {
+    color: var(--texto);
+}
+
+/* Descripción del manifiesto */
+
+.manifiesto-descripcion {
+    max-width: 680px;
+    margin: 0 auto;
+
+    color: var(--texto-secundario);
+    font-size: 1rem;
+    line-height: 2;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        min-height: 900px;
+        padding: 65px 4% 45px;
+
+        align-items: flex-start;
+    }
+
+    .hero-texto {
+        width: 70%;
+        max-width: 700px;
+
+        margin: 0 auto;
+        padding: 0;
+
+        text-align: center;
+        transform: translateY(0);
+    }
+
+    .etiqueta {
+        justify-content: center;
+    }
+
+    .hero-texto .descripcion,
+    .hero-texto .instruccion {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-coordenadas {
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    .escena-contenedor {
+        top: -20px;
+
+        height: calc(100% + 20px);
+        min-height: 900px;
+
+        transform: translateY(-20px);
+    }
+
+    .instrucciones {
+        top: auto;
+        bottom: 35px;
+        right: 5%;
+
+        transform: none;
+        width: 220px;
+    }
+
+    .manifiesto {
+        padding: 100px 8%;
+    }
+}
+
+/* =====================================
+   MÓVIL
+===================================== */
+
+@media (max-width: 550px) {
+
+    .hero {
+        min-height: 780px;
+        padding: 55px 12px 35px;
+    }
+
+    .hero-texto {
+        width: 100%;
+        transform: translateY(0);
+    }
+
+    .hero-texto h1 {
+        font-size: clamp(2.7rem, 12vw, 4rem);
+    }
+
+    .descripcion {
+        font-size: 0.9rem;
+    }
+
+    .etiqueta {
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+    }
+
+    .hero-coordenadas {
+        gap: 8px;
+        font-size: 0.48rem;
+    }
+
+    .escena-contenedor {
+        top: -15px;
+
+        height: calc(100% + 15px);
+        min-height: 780px;
+
+        transform: translateY(-15px);
+    }
+
+    .instrucciones {
+        right: 5%;
+        bottom: 20px;
+
+        width: 200px;
+    }
+
+    .instrucciones-titulo {
+        font-size: 0.62rem;
+    }
+
+    .instrucciones p {
+        font-size: 0.62rem;
+    }
+
+    .manifiesto {
+        padding: 75px 7%;
+    }
+
+    .manifiesto-etiqueta {
+        margin-bottom: 45px;
+    }
+
+    .manifiesto h2 {
+        font-size: 2.2rem;
+    }
+
+    .manifiesto-descripcion {
+        font-size: 0.9rem;
+    }
+}

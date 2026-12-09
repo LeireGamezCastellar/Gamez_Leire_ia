@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad | NEXO</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/comunidad.css">
+</head>
+
+<body class="pagina-comunidad">
+
+    <header class="cabecera">
+        <a href="index.html" class="logo">N<span>E</span>XO</a>
+
+        <nav class="navegacion">
+            <a href="descubrir.html">DESCUBRIR</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html" class="activo">COMUNIDAD</a>
+            <a href="museo.html">MUSEO DIGITAL</a>
+        </nav>
+
+        <a href="cuenta.html" class="crear-cuenta" id="enlaceCuenta">CREAR CUENTA</a>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="comunidad-hero">
+
+
+            <div class="comunidad-hero-contenido">
+                <span class="comunidad-etiqueta">CONECTAR · COMPARTIR · CREAR</span>
+
+                <h1>Las ideas<br>crecen juntas<span>.</span></h1>
+
+                <p>
+                    Un espacio para compartir preguntas, descubrir nuevas
+                    perspectivas y encontrar personas con las que hacer
+                    realidad tus ideas.
+                </p>
+
+                <a href="#muro" class="boton-enlace">
+                    EXPLORAR COMUNIDAD <span>↘</span>
+                </a>
+            </div>
+
+        </section>
+
+        <!-- INTRODUCCIÓN AL MURO -->
+        <section class="muro-introduccion" id="muro">
+
+            <div>
+                <span class="seccion-numero">01 — EL MURO</span>
+                <h2>Conversaciones<br>en movimiento.</h2>
+            </div>
+
+            <p>
+                Comparte lo que estás pensando, pregunta aquello que no sabes
+                o encuentra personas que quieran desarrollar una idea contigo.
+                Cada conversación puede ser el principio de algo nuevo.
+            </p>
+
+        </section>
+
+        <!-- ZONA PRINCIPAL -->
+        <section class="comunidad-layout">
+
+            <div class="muro-principal">
+
+                <!-- FORMULARIO PARA PUBLICAR -->
+                <section class="crear-publicacion">
+
+                    <div class="bloque-titulo">
+                        <span class="seccion-numero">COMPARTE ALGO</span>
+                        <h3>¿Qué tienes en mente?</h3>
+                    </div>
+
+                    <form id="formPublicacion">
+
+                        <div class="campo-autor">
+                            <label for="nombreAutor">Tu nombre</label>
+                            <input
+                                type="text"
+                                id="nombreAutor"
+                                placeholder="Inicia sesión para publicar"
+                                maxlength="35"
+                                readonly
+                                required
+                            >
+                        </div>
+
+                        <div class="campo-publicacion">
+                            <label for="tituloPublicacion">Título</label>
+                            <input
+                                type="text"
+                                id="tituloPublicacion"
+                                placeholder="Pon un título a tu publicación"
+                                maxlength="90"
+                                required
+                            >
+                        </div>
+
+                        <div class="campo-publicacion">
+                            <label for="textoPublicacion">Tu publicación</label>
+                            <textarea
+                                id="textoPublicacion"
+                                placeholder="Comparte una idea, plantea una pregunta o explica qué proyecto tienes en mente..."
+                                rows="5"
+                                maxlength="1200"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="publicacion-controles">
+
+                            <div class="campo-categoria">
+                                <label for="categoriaPublicacion">Categoría</label>
+
+                                <select id="categoriaPublicacion" required>
+                                    <option value="Colaboración">Colaboración</option>
+                                    <option value="Pregunta">Pregunta</option>
+                                    <option value="Inspiración">Inspiración</option>
+                                    <option value="Debate">Debate</option>
+                                    <option value="Recursos">Recursos</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="boton-publicar">
+                                PUBLICAR <span>↗</span>
+                            </button>
+
+                        </div>
+
+                        <p id="mensajePublicacion" class="mensaje-publicacion" aria-live="polite"></p>
+
+                    </form>
+
+                </section>
+
+                <!-- BARRA DE PUBLICACIONES -->
+                <div class="muro-barra">
+
+                    <div>
+                        <span class="seccion-numero">02 — CONVERSACIONES</span>
+                        <h3>Últimas publicaciones</h3>
+                    </div>
+
+                    <span id="contadorPublicaciones" class="contador-publicaciones">
+                        0 PUBLICACIONES
+                    </span>
+
+                </div>
+
+                <!-- BÚSQUEDA Y FILTROS -->
+                <div class="filtros-muro">
+
+                    <input
+                        type="search"
+                        id="buscarPublicaciones"
+                        placeholder="Buscar publicaciones..."
+                        aria-label="Buscar publicaciones"
+                    >
+
+                    <div class="categorias-filtro" id="filtrosCategorias">
+                        <button class="filtro-activo" data-categoria="Todas">TODAS</button>
+                        <button data-categoria="Colaboración">COLABORACIÓN</button>
+                        <button data-categoria="Pregunta">PREGUNTAS</button>
+                        <button data-categoria="Inspiración">INSPIRACIÓN</button>
+                        <button data-categoria="Debate">DEBATE</button>
+                        <button data-categoria="Recursos">RECURSOS</button>
+                    </div>
+
+                </div>
+
+                <!-- AQUÍ APARECEN LAS PUBLICACIONES -->
+                <div id="listaPublicaciones" class="lista-publicaciones"></div>
+
+                <p id="sinPublicaciones" class="sin-publicaciones" hidden>
+                    No se han encontrado publicaciones. Prueba otra búsqueda
+                    o crea una nueva conversación.
+                </p>
+
+            </div>
+
+            <!-- COLUMNA LATERAL -->
+            <aside class="comunidad-lateral">
+
+                <section class="lateral-bloque">
+                    <span class="seccion-numero">03 — EXPLORA</span>
+                    <h3>Encuentra tu espacio.</h3>
+
+                    <p>
+                        Cada disciplina aporta una perspectiva diferente.
+                        Descubre conversaciones que conectan con tus intereses.
+                    </p>
+
+                    <div class="lateral-categorias">
+                        <button data-categoria-lateral="Colaboración">
+                            <span>01</span> Colaboraciones <span>↗</span>
+                        </button>
+
+                        <button data-categoria-lateral="Pregunta">
+                            <span>02</span> Preguntas <span>↗</span>
+                        </button>
+
+                        <button data-categoria-lateral="Inspiración">
+                            <span>03</span> Inspiración <span>↗</span>
+                        </button>
+
+                        <button data-categoria-lateral="Recursos">
+                            <span>04</span> Recursos <span>↗</span>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="lateral-destacado">
+                    <span>¿TIENES UNA IDEA?</span>
+
+                    <h3>Encuentra a otras personas para desarrollarla.</h3>
+
+                    <p>
+                        Comparte tu propuesta y descubre quién puede ayudarte
+                        a llevarla más lejos.
+                    </p>
+
+                    <a href="#formPublicacion">EMPEZAR A COMPARTIR ↗</a>
+                </section>
+
+                <section class="lateral-informacion">
+                    <span class="seccion-numero">NEXO COMMUNITY</span>
+
+                    <p>
+                        Un lugar donde las disciplinas se encuentran y las
+                        conversaciones se convierten en posibilidades.
+                    </p>
+                </section>
+
+            </aside>
+
+        </section>
+
+
+    </main>
+
+    <footer class="pie">
+
+        <div class="pie-logo">
+            <a href="index.html">NEXO</a>
+            <p>Una plataforma para investigar, crear y compartir entre disciplinas.</p>
+        </div>
+
+        <nav class="pie-enlaces">
+            <a href="descubrir.html">ARCHIVO</a>
+            <a href="proyectos.html">PROYECTOS</a>
+            <a href="comunidad.html">COMUNIDAD</a>
+        </nav>
+
+        <div class="pie-info">
+            <span>MADRID · 2026</span>
+            <p>UN PROYECTO ABIERTO Y EN EVOLUCIÓN</p>
+        </div>
+
+    </footer>
+
+    <script src="js/comunidad.js"></script>
+
+</body>
+</html>
